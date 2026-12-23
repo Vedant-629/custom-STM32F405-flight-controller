@@ -1,9 +1,5 @@
 # Custom STM32F405 Flight Controller — PCB Design
 
-> **Project type:** Freelance hardware-design project  
-> **Scope represented here:** PCB design and hardware documentation  
-> **Repository visibility:** Private
-
 ## Overview
 
 This repository documents a custom flight-controller PCB developed as a freelance hardware-design project. The board is based on the **FeroFlyF405** hardware platform by [Ozonised](https://github.com/Ozonised/FeroFlyF405), which is used here as the reference for the hardware architecture and component selection.
