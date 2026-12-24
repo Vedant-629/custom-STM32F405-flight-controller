@@ -13,7 +13,7 @@ The upstream repository contains its own KiCad schematic and PCB design, librari
 
 ## Correct representation of this project
 
-This repository is a private portfolio/showcase record of a freelance PCB-design project. The reference design is used to describe the hardware platform and architecture.
+This repository is a portfolio/showcase record of a freelance PCB-design project. The reference design is used to describe the hardware platform and architecture.
 
 When presenting this work:
 
@@ -28,7 +28,11 @@ When presenting this work:
 
 The upstream repository includes a LICENSE file. Before copying or redistributing upstream design files, images, libraries, enclosure models or other assets, read that license and comply with its terms, including applicable attribution and notice requirements.
 
-A link and attribution identify the reference, but attribution alone does not grant permission to redistribute copyrighted material. Keep this repository private as requested and do not add a license to this repository unless project ownership and the freelance agreement permit it.
+A link and attribution identify the reference, but attribution alone does not grant permission to redistribute copyrighted material. This repository is currently configured as public. Repository visibility and licensing are separate: making a repository public exposes its contents, while the CERN-OHL-P license grants reuse rights to covered hardware design files. Do not publish confidential customer material or files outside the scope of the applicable project agreement.
+
+## License and notices
+
+The upstream FeroFlyF405 project is distributed under CERN-OHL-P v2. This repository includes a copy of that license for the hardware design material. Keep the upstream attribution and applicable notices with covered source files. If any files are derived or modified, add the required modification notice (date and brief description) to those files or an associated notice record as required by the license.
 
 ## Project status
 
