@@ -41,6 +41,9 @@ These bullets describe the design context, not completed validation. Implementat
 
 ```text
 .
+├── .gitignore
+├── LICENSE
+├── NOTICE.md
 ├── 405-main/
 │   ├── 405.kicad_pro
 │   ├── 405.kicad_pcb
@@ -52,6 +55,7 @@ These bullets describe the design context, not completed validation. Implementat
 │   ├── IO.kicad_sch
 │   ├── IO1.kicad_sch
 │   ├── IO2.kicad_sch
+│   ├── peripherals 2.kicad_sch
 │   └── Lib/
 ├── Hardware/
 │   ├── PCB_Layout/          # Layer and board-outline SVG exports
@@ -62,7 +66,11 @@ These bullets describe the design context, not completed validation. Implementat
 │   ├── PCB_Layout.png
 │   └── PC_PCB_3D_2.png
 ├── Documentation/
-└── LICENSE
+└── Documentation/
+    ├── hardware-overview.md
+    ├── interfaces.md
+    ├── power-and-layout.md
+    └── reference-and-attribution.md
 ```
 
 The KiCad project, hierarchical schematic sheets, local symbol/footprint libraries, PCB layout, schematic PDF, and render images are included. The local KiCad preferences file is intentionally excluded because it stores workstation-specific UI state.
