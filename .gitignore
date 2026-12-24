@@ -1,0 +1,19 @@
+# KiCad local preferences and lock files
+*.kicad_prl
+*.lck
+*.kicad_swp
+*-backups/
+
+# Build / generated output
+*.o
+*.elf
+*.hex
+*.bin
+build/
+dist/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
