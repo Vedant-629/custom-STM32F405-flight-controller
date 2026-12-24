@@ -41,6 +41,7 @@ These bullets describe the design context, not completed validation. Implementat
 
 ```text
 .
+├── README.md
 ├── .gitignore
 ├── LICENSE
 ├── NOTICE.md
@@ -58,14 +59,10 @@ These bullets describe the design context, not completed validation. Implementat
 │   ├── peripherals 2.kicad_sch
 │   └── Lib/
 ├── Hardware/
-│   ├── PCB_Layout/          # Layer and board-outline SVG exports
+│   ├── PCB_Layout/
 │   └── Schematic/
 │       └── 405.pdf
 ├── Images/
-│   ├── FC_PCB_3D_1.png
-│   ├── PCB_Layout.png
-│   └── PC_PCB_3D_2.png
-├── Documentation/
 └── Documentation/
     ├── hardware-overview.md
     ├── interfaces.md
@@ -84,8 +81,6 @@ The KiCad project, hierarchical schematic sheets, local symbol/footprint librari
 ![Flight controller 3D render — alternate view](Images/PC_PCB_3D_2.png)
 
 [Open the schematic PDF](Hardware/Schematic/405.pdf).
-
-
 
 ## Documentation
 
