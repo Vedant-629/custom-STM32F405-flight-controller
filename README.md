@@ -41,15 +41,43 @@ These bullets describe the design context, not completed validation. Implementat
 
 ```text
 .
-├── README.md
-└── Documentation/
-    ├── hardware-overview.md
-    ├── interfaces.md
-    ├── power-and-layout.md
-    └── reference-and-attribution.md
+├── 405-main/
+│   ├── 405.kicad_pro
+│   ├── 405.kicad_pcb
+│   ├── 405.kicad_sch
+│   ├── MCU.kicad_sch
+│   ├── IMUs.kicad_sch
+│   ├── Power.kicad_sch
+│   ├── Peripherals.kicad_sch
+│   ├── IO.kicad_sch
+│   ├── IO1.kicad_sch
+│   ├── IO2.kicad_sch
+│   └── Lib/
+├── Hardware/
+│   ├── PCB_Layout/          # Layer and board-outline SVG exports
+│   └── Schematic/
+│       └── 405.pdf
+├── Images/
+│   ├── FC_PCB_3D_1.png
+│   ├── PCB_Layout.png
+│   └── PC_PCB_3D_2.png
+├── Documentation/
+└── LICENSE
 ```
 
-Add the actual KiCad source files, renders and manufacturing outputs in clearly named directories when ready. Do not add upstream reference files unless redistribution is permitted by their license and the relevant project agreement.
+The KiCad project, hierarchical schematic sheets, local symbol/footprint libraries, PCB layout, schematic PDF, and render images are included. The local KiCad preferences file is intentionally excluded because it stores workstation-specific UI state.
+
+### Design previews
+
+![Flight controller 3D render](Images/FC_PCB_3D_1.png)
+
+![Flight controller PCB layout](Images/PCB_Layout.png)
+
+![Flight controller 3D render — alternate view](Images/PC_PCB_3D_2.png)
+
+[Open the schematic PDF](Hardware/Schematic/405.pdf).
+
+
 
 ## Documentation
 
@@ -69,6 +97,10 @@ The upstream project remains the work of its respective author(s). This reposito
 This is a **PCB-design showcase**. It does not include flight-controller firmware, a board-specific INAV target, flight-test results, production qualification or safety certification unless such artifacts are explicitly added later.
 
 A connector label or nominal interface count does not by itself establish pin compatibility, timer allocation, electrical limits or firmware support. Verify the actual schematic, PCB revision, BOM, MCU pin mapping and firmware target before connecting hardware.
+
+## License
+
+The hardware design files are distributed under the CERN Open Hardware Licence Version 2 — Permissive (CERN-OHL-P), included in [LICENSE](LICENSE). This repository identifies FeroFlyF405 by Ozonised as the upstream hardware reference; retain applicable notices when using or redistributing covered design files. See [reference and attribution](Documentation/reference-and-attribution.md) for scope.
 
 ## Safety
 
